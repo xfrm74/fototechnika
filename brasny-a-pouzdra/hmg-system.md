@@ -2,7 +2,9 @@
 
 Kompaktní sestava pro rychlý přístup k fotoaparátu na hrudi/těle s integrovaným nouzovým a hydratačním modulem v samostatné ploché DCF taštičce zasunuté **svisle podél vnitřního boku** brašny.
 
-![Schéma HMG Camera Pod Large se svislou DCF kapsou](assets/hmg-vertical-layout.png)
+![Schéma HMG Camera Pod Large se svislou DCF kapsou](assets/hmg-vertical-layout.jpg)
+
+*Schéma ukazuje princip svislého uložení. Obsah kapsy je na něm ještě v původní variantě (SWAT-T + Z-fold gáza), aktuální sestava je v [části 3](#3-obsah-dcf-kapsy-finální-sestava).*
 
 ---
 
@@ -44,6 +46,8 @@ Kompaktní sestava pro rychlý přístup k fotoaparátu na hrudi/těle s integro
 ## 3. Obsah DCF kapsy (finální sestava)
 
 Původní varianta *SWAT-T + Z-fold gáza* byla nahrazena jediným **4" izraelským tlakovým obvazem** (úspora cca 55–60 g a jednodušší manipulace).
+
+![Vnitřní uspořádání plochého DCF pouzdra 19 × 11 cm](assets/hmg-dcf-pouzdro.jpg)
 
 | Položka | Rozměry / Parametry | Hmotnost | Uložení v kapse |
 | :--- | :--- | :--- | :--- |
