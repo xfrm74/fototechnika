@@ -53,7 +53,7 @@ Původní varianta *SWAT-T + Z-fold gáza* byla nahrazena jediným **4" izraelsk
 
 | Položka | Rozměry / Parametry | Hmotnost | Uložení v kapse |
 | :--- | :--- | :--- | :--- |
-| **4" izraelský obvaz** ([FirstCare FCP01](https://www.bexamed.cz/p/izraelsky-tlakovy-obvaz-firstcare-fcp01) / [Rhino Rescue 4"](https://www.alfarescue.cz/izraelske-obvazy-a-olaesy/rhino-rescue-izraelsky-tlakovy-obvaz-4-/)) | Vakuovaný (`~10,5 × 7,5 × 2,5 cm`), tlaková spona | `65–70 g` *(FCP01)* / `35–55 g` *(Rhino)* | Vedle / nad filtrem podle finálního prostoru |
+| **4" izraelský obvaz** ([FirstCare FCP01](https://www.bexamed.cz/p/izraelsky-tlakovy-obvaz-firstcare-fcp01) / [Rhino Rescue 4"](https://www.alfarescue.cz/izraelske-obvazy-a-olaesy/rhino-rescue-izraelsky-tlakovy-obvaz-4-/)) | Vakuovaný (`~10,5 × 7,5 × 2,5 cm`), tlaková spona | `65–70 g` *(FCP01)* / `35–55 g` *(Rhino)* | Spodní a střední část kapsy |
 | **Nitecore NU20 Classic** (čelovka) | `5,2 × 3,3 × 2,4 cm`, zapnutý lock | `38 g` | Horní část kapsy |
 | **Náhradní baterie Sony NP-FZ100** *(volitelně)* | `5,2 × 3,9 × 2,3 cm` | `83 g` | Horní část vedle čelovky (v zip-sáčku / s krytkou kontaktů) |
 | **Mini nožík (35 mm)** | Přívěskový Victorinox | `~10–15 g` | Připnutý na poutko u zipu (mimo vakuový obal obvazu!) |
