@@ -17,6 +17,10 @@ Kompaktní sestava pro rychlý přístup k fotoaparátu na hrudi/těle s nouzov�
 * **Celková délka sestavy (s krytkou):** `17,5 cm`
 * **Popruh:** Peak Design Leash (uložený ve volném prostoru nad tělem pod zipem)
 
+| HMG Camera Pod | Sony a7C II | Sigma 20–200 mm | Peak Design Leash |
+| :---: | :---: | :---: | :---: |
+| <img src="assets/camera-pod.jpg" alt="HMG Camera Pod" width="180"> | <img src="assets/sony-a7c-ii.jpg" alt="Sony a7C II" width="180"> | <img src="assets/sigma-20-200.jpg" alt="Sigma 20–200 mm" width="180"> | <img src="assets/peak-design-leash.jpg" alt="Peak Design Leash" width="180"> |
+
 > **Poznámka ke geometrii:** Camera Pod Large se směrem ke dnu výrazně zužuje (`10,9 cm` → `5,5 cm` hloubka). Fotoaparát míří objektivem kolmo dolů; při pohledu shora je vidět pouze zadní stěna s displejem (`12,5 × 7,0 cm`).
 
 ---
@@ -32,10 +36,10 @@ Kompaktní sestava pro rychlý přístup k fotoaparátu na hrudi/těle s nouzov�
 
 | Produkt | Obchod | Rozměry | Hmotnost | Cena (orient.) | Poznámka |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Hilltop Packs Zipper Pouch – M](https://www.pod7kilo.cz/p/organizacni-kapsa-hilltop-packs-zipper-pouch/organizacni-kapsa-hilltop-packs-zipper-pouch-electronics-41-m/)** | Pod 7 kilo | `19 × 11 cm` | `12 g` | ~700 Kč | Nejpřesnější rozměr bez mačkání, plochý střih, voděodolný zip |
-| **[Toaletní taška z DCF MamTam (0,5 l)](https://www.pod7kilo.cz/p/toaletni-taska-z-dcf-mamtam/)** | Pod 7 kilo | `19,5 × 13 cm` | `10 g` | 610 Kč | O 2 cm širší, poddajná, o něco víc objemu |
-| **[Hyberg ZIP Bag Lite – S](https://gramino.cz/p/hyberg-zip-bag-lite)** | Gramino | `16,5 × 7,5 × 7 cm` | `13 g` | ~700–850 Kč | 3D tvar – hůř se zasouvá vedle foťáku |
-| **[HMG Zippy (1 l)](https://www.pod7kilo.cz/p/tasticka-hyperlite-mountain-gear-zippy/)** | Pod 7 kilo / Gramino | `17,8 × 7,6 × 7,6 cm` | `15 g` | 890 Kč | Příliš tuhý 3D tubus na šířku 7,6 cm |
+| **[Hilltop Packs Zipper Pouch – M](https://www.pod7kilo.cz/p/organizacni-kapsa-hilltop-packs-zipper-pouch/organizacni-kapsa-hilltop-packs-zipper-pouch-electronics-41-m/)**<br><img src="assets/kapsa-hilltop.jpg" alt="Hilltop Zipper Pouch" width="110"> | Pod 7 kilo | `19 × 11 cm` | `12 g` | ~700 Kč | Nejpřesnější rozměr bez mačkání, plochý střih, voděodolný zip |
+| **[Toaletní taška z DCF MamTam (0,5 l)](https://www.pod7kilo.cz/p/toaletni-taska-z-dcf-mamtam/)**<br><img src="assets/kapsa-mamtam.jpg" alt="MamTam DCF" width="110"> | Pod 7 kilo | `19,5 × 13 cm` | `10 g` | 610 Kč | O 2 cm širší, poddajná, o něco víc objemu |
+| **[Hyberg ZIP Bag Lite – S](https://gramino.cz/p/hyberg-zip-bag-lite)**<br><img src="assets/kapsa-hyberg.jpg" alt="Hyberg ZIP Bag Lite" width="110"> | Gramino | `16,5 × 7,5 × 7 cm` | `13 g` | ~700–850 Kč | 3D tvar – hůř se zasouvá vedle foťáku |
+| **[HMG Zippy (1 l)](https://www.pod7kilo.cz/p/tasticka-hyperlite-mountain-gear-zippy/)**<br><img src="assets/kapsa-hmg-zippy.jpg" alt="HMG Zippy" width="110"> | Pod 7 kilo / Gramino | `17,8 × 7,6 × 7,6 cm` | `15 g` | 890 Kč | Příliš tuhý 3D tubus na šířku 7,6 cm |
 
 ---
 
@@ -47,9 +51,9 @@ Brašna visí na krku, takže tahle výbava zůstává po ruce i bez batohu. Ost
 
 | Položka | Rozměry / Parametry | Hmotnost | Uložení v kapse |
 | :--- | :--- | :--- | :--- |
-| **4" izraelský obvaz** ([FirstCare FCP01](https://www.bexamed.cz/p/izraelsky-tlakovy-obvaz-firstcare-fcp01) / [Rhino Rescue 4"](https://www.alfarescue.cz/izraelske-obvazy-a-olaesy/rhino-rescue-izraelsky-tlakovy-obvaz-4-/)) | `~10,5 × 7,5 × 2,5 cm`, tlaková spona | `65–70 g` *(FCP01)* / `35–55 g` *(Rhino)* | Dole |
-| **Powerbanka Nitecore NC10000** *(typ ověřit na štítku)* | `8,9 × 4,5 × 2,3 cm`, světlo `50 lm` | `169 g` | Nad obvazem |
-| **Náhradní baterie Sony NP-FZ100** | `5,2 × 3,9 × 2,3 cm` | `83 g` | Nad obvazem, s krytkou kontaktů |
+| **4" izraelský obvaz** ([FirstCare FCP01](https://www.bexamed.cz/p/izraelsky-tlakovy-obvaz-firstcare-fcp01) / [Rhino Rescue 4"](https://www.alfarescue.cz/izraelske-obvazy-a-olaesy/rhino-rescue-izraelsky-tlakovy-obvaz-4-/))<br><img src="assets/obvaz-fcp01.jpg" alt="FirstCare FCP01" width="110"> <img src="assets/obvaz-rhino.jpg" alt="Rhino Rescue" width="110"> | `~10,5 × 7,5 × 2,5 cm`, tlaková spona | `65–70 g` *(FCP01)* / `35–55 g` *(Rhino)* | Dole |
+| **Powerbanka Nitecore NC10000** *(typ ověřit na štítku)*<br><img src="assets/nitecore-nc10000.jpg" alt="Nitecore NC10000" width="110"> | `8,9 × 4,5 × 2,3 cm`, světlo `50 lm` | `169 g` | Nad obvazem |
+| **Náhradní baterie Sony NP-FZ100**<br><img src="assets/baterie-np-fz100.jpg" alt="Sony NP-FZ100" width="110"> | `5,2 × 3,9 × 2,3 cm` | `83 g` | Nad obvazem, s krytkou kontaktů |
 | **Kabel USB-C** (krátký) | smotaný | `~20 g` | Trvale v kapse |
 | **Resuscitační rouška** | plochá | `~10 g` | Naplocho kdekoli |
 | **DCF kapsa** (Hilltop M / MamTam) | `19 × 11 cm` / `19,5 × 13 cm` | `10–12 g` | Svisle podél boku v HMG Large |
@@ -58,7 +62,7 @@ Brašna visí na krku, takže tahle výbava zůstává po ruce i bez batohu. Ost
 
 | Položka | Rozměry / Parametry | Hmotnost | Uložení |
 | :--- | :--- | :--- | :--- |
-| **Škrtidlo SWAT-T** | `11,4 × 7,6 × 1,5 cm` (balené) | `~95–115 g` | Naplocho nad foťákem, ihned po rozepnutí |
+| **Škrtidlo SWAT-T**<br><img src="assets/swat-t.jpg" alt="SWAT-T" width="110"> | `11,4 × 7,6 × 1,5 cm` (balené) | `~95–115 g` | Naplocho nad foťákem, ihned po rozepnutí |
 
 * **Proč není SWAT-T v kapse:** vedle obvazu se na délku nevejde a na sobě by kapsa měla asi `4 cm`. Nad foťákem je volných `4,5–5,5 cm`.
 * **Celková váha:** cca `430–480 g` (kapsa se vším a SWAT-T).
