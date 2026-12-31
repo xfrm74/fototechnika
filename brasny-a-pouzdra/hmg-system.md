@@ -80,3 +80,25 @@ Brašna visí na krku, takže tahle výbava zůstává po ruce i bez batohu. Ost
 * **72mm CPL/UV filtr:** Do DCF kapsy se nevejde – vozit ho buď přímo na objektivu, nebo mimo brašnu.
 * **Vyřazená varianta – kapsa zvenčí na boku:** Připnutí na mikrokarabiny z boku brašny sice nechává hlavní komoru zcela volnou, ale váha modulu by na hrudi táhla brašnu ke straně a houpala se při chůzi.
 * **Výcvik:** použití škrtidla a tlakového obvazu si nacvičit na kurzu první pomoci.
+
+---
+
+## Zdroje obrázků
+
+Fotografie patří svým autorům (výrobcům nebo prodejcům). Jsou zde jen pro osobní přehled, bez udělené licence k dalšímu šíření. Staženo 31. 12. 2026, zmenšeno.
+
+| Obrázek | Značka | Převzato z |
+| :--- | :--- | :--- |
+| Brašna HMG Camera Pod | Hyperlite Mountain Gear | [hyperlitemountaingear.com](https://www.hyperlitemountaingear.com/products/camera-pod) |
+| Sony a7C II | Sony | [Camtec Photo](https://www.camtecphoto.com/en/product/sony-alpha-7c-ii-body-black) |
+| Sigma 20–200 mm | Sigma | [sigma-global.com](https://www.sigma-global.com/en/lenses/c025_20_200_35_63/) |
+| Peak Design Leash | Peak Design | [Nalehko.cz](https://www.nalehko.cz/en/popruh-peak-design-leash/) |
+| Hilltop Zipper Pouch | Hilltop Packs | [Pod 7 kilo](https://www.pod7kilo.cz/p/organizacni-kapsa-hilltop-packs-zipper-pouch/organizacni-kapsa-hilltop-packs-zipper-pouch-electronics-41-m/) |
+| MamTam DCF | MamTam | [Pod 7 kilo](https://www.pod7kilo.cz/p/toaletni-taska-z-dcf-mamtam/) |
+| Hyberg ZIP Bag Lite | Hyberg | [Gramino](https://gramino.cz/p/hyberg-zip-bag-lite) |
+| HMG Zippy | Hyperlite Mountain Gear | [Pod 7 kilo](https://www.pod7kilo.cz/p/tasticka-hyperlite-mountain-gear-zippy/) |
+| Obvaz FCP01 | FirstCare | [Bexamed](https://www.bexamed.cz/p/izraelsky-tlakovy-obvaz-firstcare-fcp01) |
+| Obvaz Rhino | Rhino Rescue | [ALFA-RESCUE](https://www.alfarescue.cz/izraelske-obvazy-a-olaesy/rhino-rescue-izraelsky-tlakovy-obvaz-4-/) |
+| Nitecore NC10000 | Nitecore | [nitecore.com](https://www.nitecore.com/mobile-product/nc10000) |
+| Baterie NP-FZ100 | Sony | [PROCAM](https://procam.com/products/sony-np-fz100-rechargeable-lithium-ion-battery-2280mah) |
+| SWAT-T | Safeguard Medical | [safeguardmedical.com](https://safeguardmedical.com/products/swat-t%E2%84%A2-tourniquet) |
