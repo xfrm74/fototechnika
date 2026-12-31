@@ -49,17 +49,19 @@ Původní varianta *SWAT-T + Z-fold gáza* byla nahrazena jediným **4" izraelsk
 
 ![Vnitřní uspořádání plochého DCF pouzdra 19 × 11 cm](assets/hmg-dcf-pouzdro.jpg)
 
+*Na obou obrázcích je ještě filtr Platypus QuickDraw, aktuálně se používá Sawyer Mini.*
+
 | Položka | Rozměry / Parametry | Hmotnost | Uložení v kapse |
 | :--- | :--- | :--- | :--- |
-| **Platypus QuickDraw** (filtr) | `12,7 × 4,6 cm`, průtok až `3 l/min`, oboustranné krytky | `67 g` | **Svisle** podél levého boku (napříč přes šířku `11 cm` se nevejde) |
+| **Sawyer Mini** (filtr, vlastní) | délka `~13,5–14 cm`, průměr `~3,5 cm` *(přeměřit)* | `~40–60 g` *(zvážit)* | **Svisle** podél levého boku (napříč přes šířku `11 cm` se nevejde), v zip-sáčku |
 | **4" izraelský obvaz** ([FirstCare FCP01](https://www.bexamed.cz/p/izraelsky-tlakovy-obvaz-firstcare-fcp01) / [Rhino Rescue 4"](https://www.alfarescue.cz/izraelske-obvazy-a-olaesy/rhino-rescue-izraelsky-tlakovy-obvaz-4-/)) | Vakuovaný (`~10,5 × 7,5 × 2,5 cm`), tlaková spona | `65–70 g` *(FCP01)* / `35–55 g` *(Rhino)* | Vedle / nad filtrem podle finálního prostoru |
 | **Nitecore NU20 Classic** (čelovka) | `5,2 × 3,3 × 2,4 cm`, zapnutý lock | `38 g` | Horní část kapsy |
 | **Náhradní baterie Sony NP-FZ100** *(volitelně)* | `5,2 × 3,9 × 2,3 cm` | `83 g` | Horní část vedle čelovky (v zip-sáčku / s krytkou kontaktů) |
 | **Mini nožík (35 mm)** | Přívěskový Victorinox | `~10–15 g` | Připnutý na poutko u zipu (mimo vakuový obal obvazu!) |
 | **DCF kapsa** (Hilltop M / MamTam) | `19 × 11 cm` / `19,5 × 13 cm` | `10–12 g` | Svisle podél boku v HMG Large |
 
-* **Celková váha modulu:** cca `180–200 g` (bez náhradní baterie, s FCP01).
-* **Proč Platypus QuickDraw místo Sawyer Mini:** Sawyer Mini je sice o něco užší (`~3,5 cm`) a lehčí (`~39–54 g`), ale QuickDraw má **nacvakávací krytky na obou koncích** – nevyteče do kapsy k elektronice ani k obvazu a čistí se bez stříkačky.
+* **Celková váha modulu:** cca `170–190 g` (bez náhradní baterie, s FCP01).
+* **Filtr – Sawyer Mini:** Používá se Sawyer Mini, který už je k dispozici. Je užší než dříve zvažovaný Platypus QuickDraw (`4,6 cm`), takže vedle foťáku zabere méně místa. Nemá krytky na obou koncích jako QuickDraw, proto patří do zip-sáčku, aby nenamočil elektroniku ani obvaz.
 
 ---
 
@@ -68,5 +70,5 @@ Původní varianta *SWAT-T + Z-fold gáza* byla nahrazena jediným **4" izraelsk
 * **Ochrana vakuového obvazu a baterie:** 35mm nožík (a jeho kovový kroužek) musí být izolovaný u poutka/zipu, aby při otřesech nepropíchl vakuovou fólii izraelského obvazu ani nezkratoval kontakty baterie.
 * **72mm CPL/UV filtr:** Do DCF kapsy (`19 × 11 cm`) se v obalu (`~8,5 × 8,5 cm`) už **nevejde** – vozit ho buď přímo na objektivu, nebo v tenkém sáčku nahoře pod zipem Camera Podu / mimo brašnu.
 * **Vyřazená varianta – kapsa zvenčí na boku:** Připnutí na mikrokarabiny z boku brašny sice nechává hlavní komoru zcela volnou, ale při váze ~250–265 g by na hrudi táhla brašnu ke straně a houpala se při chůzi.
-* **Vyřazená varianta – plochá kapsa vodorovně nad foťákem:** Reálná vůle nad tělem je `4,5–5,5 cm` (objektiv se zaklíní výš nad dnem). Pro ultra-flat věci by fungovala, ale filtr Ø `4,6 cm` by ji tlačil přímo do zipu.
-* **Záloha:** Pokud by se svislé uložení s FCP01 + QuickDraw v praxi ukázalo moc natěsno, jako záložní krok zůstává návrat ke kombinaci *SWAT-T + Z-fold gáza* nebo přesun filtru do boční síťované kapsy batohu.
+* **Vyřazená varianta – plochá kapsa vodorovně nad foťákem:** Reálná vůle nad tělem je `4,5–5,5 cm` (objektiv se zaklíní výš nad dnem). Pro ultra-flat věci by fungovala, ale filtr Ø `~3,5 cm` by ji tlačil přímo do zipu.
+* **Záloha:** Pokud by se svislé uložení s FCP01 + Sawyer Mini v praxi ukázalo moc natěsno, jako záložní krok zůstává návrat ke kombinaci *SWAT-T + Z-fold gáza* nebo přesun filtru do boční síťované kapsy batohu.
