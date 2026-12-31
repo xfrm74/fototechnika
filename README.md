@@ -10,5 +10,5 @@
 
 ## Objektivy
 
-- [Sigma 20–200 mm f/3.5–6.3 DG | Contemporary](lenses/sigma-20-200/README.md)
+- [Sigma 20–200 mm f/3.5–6.3 DG Contemporary](lenses/sigma-20-200/README.md)
 - [Sony FE 28–60 mm f/4–5.6](lenses/sony-fe-28-60/README.md)
