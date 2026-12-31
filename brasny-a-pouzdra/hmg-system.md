@@ -1,6 +1,6 @@
 # HMG Camera Pod Large – Modulární systém (Foto + IFAK)
 
-Kompaktní sestava pro rychlý přístup k fotoaparátu na hrudi/těle s integrovaným nouzovým modulem v samostatné ploché DCF taštičce zasunuté **svisle podél vnitřního boku** brašny.
+Kompaktní sestava pro rychlý přístup k fotoaparátu na hrudi/těle s nouzovým a napájecím modulem v samostatné ploché DCF taštičce zasunuté **svisle podél vnitřního boku** brašny.
 
 ---
 
@@ -26,7 +26,7 @@ Kompaktní sestava pro rychlý přístup k fotoaparátu na hrudi/těle s integro
 ### Finální koncepce
 * **Pozice:** Zasunuta **svisle podél jednoho z vnitřních boků** Camera Podu (nikoli naplocho na displeji foťáku).
 * **Cílový bezpečný rozměr:** cca `19–20 × 10–11 cm`, měkká obálka bez pevného 3D dna, která se ve spodní části přirozeně přizpůsobí zúžení brašny.
-* **Prostorové součty nahoře:** tělo Sony a7C II (`12,5 cm`) + tloušťka boční kapsy (`~2,5 cm`, určuje ji obvaz) ≈ `15 cm` oproti `16,5 cm` hornímu otvoru. S telefonem položeným na obvazu (`~3,5 cm`) vychází `~16 cm`.
+* **Prostorové součty nahoře:** tělo Sony a7C II (`12,5 cm`) + tloušťka boční kapsy (`~2,5 cm`) ≈ `15 cm` oproti `16,5 cm` hornímu otvoru. Níže se brašna zužuje, proto ověřit nanečisto.
 
 ### Výběr komerčních DCF kapes (CZ e-shopy)
 
@@ -39,29 +39,40 @@ Kompaktní sestava pro rychlý přístup k fotoaparátu na hrudi/těle s integro
 
 ---
 
-## 3. Obsah DCF kapsy (finální sestava)
+## 3. Krizová výbava (finální sestava)
 
-Původní varianta *SWAT-T + Z-fold gáza* byla nahrazena jediným **4" izraelským tlakovým obvazem** (úspora cca 55–60 g a jednodušší manipulace).
+Brašna visí na krku, takže tahle výbava zůstává po ruce i bez batohu. Ostatní elektronika a lékárnička jsou v batohu.
+
+### V DCF kapse
 
 | Položka | Rozměry / Parametry | Hmotnost | Uložení v kapse |
 | :--- | :--- | :--- | :--- |
-| **Samsung Galaxy S26 Ultra** | `17 × 8 × ~1 cm` | `~215 g` + obal | Na plocho přes obvaz a čelovku, displejem od tvrdých předmětů *(uložení ověřit, viz níže)* |
-| **4" izraelský obvaz** ([FirstCare FCP01](https://www.bexamed.cz/p/izraelsky-tlakovy-obvaz-firstcare-fcp01) / [Rhino Rescue 4"](https://www.alfarescue.cz/izraelske-obvazy-a-olaesy/rhino-rescue-izraelsky-tlakovy-obvaz-4-/)) | Vakuovaný (`~10,5 × 7,5 × 2,5 cm`), tlaková spona | `65–70 g` *(FCP01)* / `35–55 g` *(Rhino)* | Spodní a střední část kapsy |
-| **Nitecore NU20 Classic** (čelovka) | `5,2 × 3,3 × 2,4 cm`, zapnutý lock | `38 g` | Horní část kapsy |
-| **Náhradní baterie Sony NP-FZ100** *(volitelně)* | `5,2 × 3,9 × 2,3 cm` | `83 g` | Horní část vedle čelovky (v zip-sáčku / s krytkou kontaktů) |
-| **Mini nožík (35 mm)** | Přívěskový Victorinox | `~10–15 g` | Připnutý na poutko u zipu (mimo vakuový obal obvazu!) |
+| **4" izraelský obvaz** ([FirstCare FCP01](https://www.bexamed.cz/p/izraelsky-tlakovy-obvaz-firstcare-fcp01) / [Rhino Rescue 4"](https://www.alfarescue.cz/izraelske-obvazy-a-olaesy/rhino-rescue-izraelsky-tlakovy-obvaz-4-/)) | `~10,5 × 7,5 × 2,5 cm`, tlaková spona | `65–70 g` *(FCP01)* / `35–55 g` *(Rhino)* | Dole |
+| **Powerbanka Nitecore NC10000** *(typ ověřit na štítku)* | `8,9 × 4,5 × 2,3 cm`, světlo `50 lm` | `169 g` | Nad obvazem |
+| **Náhradní baterie Sony NP-FZ100** | `5,2 × 3,9 × 2,3 cm` | `83 g` | Nad obvazem, s krytkou kontaktů |
+| **Kabel USB-C** (krátký) | smotaný | `~20 g` | Trvale v kapse |
+| **Resuscitační rouška** | plochá | `~10 g` | Naplocho kdekoli |
 | **DCF kapsa** (Hilltop M / MamTam) | `19 × 11 cm` / `19,5 × 13 cm` | `10–12 g` | Svisle podél boku v HMG Large |
 
-* **Celková váha modulu:** cca `340–380 g` (s telefonem a FCP01, bez náhradní baterie).
-* **Ověřit – telefon a zúžení brašny:** hloubka brašny klesá z `10,9 cm` nahoře na `5,5 cm` u dna. Při rovnoměrném zúžení má `8 cm` až asi `11 cm` nad dnem, takže `17 cm` dlouhý telefon by nahoře přečníval přes `24,1 cm` vysokou brašnu asi o `4 cm`. Jde o výpočet bez započtení pružnosti stěn.
+### Nahoře pod zipem (mimo kapsu)
+
+| Položka | Rozměry / Parametry | Hmotnost | Uložení |
+| :--- | :--- | :--- | :--- |
+| **Škrtidlo SWAT-T** | `11,4 × 7,6 × 1,5 cm` (balené) | `~95–115 g` | Naplocho nad foťákem, ihned po rozepnutí |
+
+* **Proč není SWAT-T v kapse:** vedle obvazu se na délku nevejde a na sobě by kapsa měla asi `4 cm`. Nad foťákem je volných `4,5–5,5 cm`.
+* **Celková váha:** cca `430–480 g` (kapsa se vším a SWAT-T).
+
+### Použití powerbanky
+* Nouzové dobití fotoaparátu v brašně (vypnutého) přes USB-C. Vyzkoušet, jestli se konektor vedle kapsy do portu vejde, případně použít pravoúhlý.
+* Nouzové světlo do ruky.
 
 ---
 
 ## 4. Provozní zásady a vyřazené varianty
 
-* **Ochrana vakuového obvazu a baterie:** 35mm nožík (a jeho kovový kroužek) musí být izolovaný u poutka/zipu, aby při otřesech nepropíchl vakuovou fólii izraelského obvazu ani nezkratoval kontakty baterie.
-* **72mm CPL/UV filtr:** Do DCF kapsy se k telefonu nevejde – vozit ho buď přímo na objektivu, nebo v tenkém sáčku nahoře pod zipem Camera Podu, případně mimo brašnu.
-* **Ochrana telefonu:** nožík a jeho kroužek držet u poutka, aby nepoškrábaly displej.
+* **Vyzkoušet nanečisto:** kapsu vyskládat na stole (na výšku vychází těsně) a s foťákem a SWAT-T zkontrolovat, že jde zavřít zip.
+* **Ochrana baterie:** kontakty vždy zakryté krytkou.
+* **72mm CPL/UV filtr:** Do DCF kapsy se nevejde – vozit ho buď přímo na objektivu, nebo mimo brašnu.
 * **Vyřazená varianta – kapsa zvenčí na boku:** Připnutí na mikrokarabiny z boku brašny sice nechává hlavní komoru zcela volnou, ale váha modulu by na hrudi táhla brašnu ke straně a houpala se při chůzi.
-* **Vyřazená varianta – plochá kapsa vodorovně nad foťákem:** Reálná vůle nad tělem je `4,5–5,5 cm` (objektiv se zaklíní výš nad dnem). Pro ultra-flat věci by fungovala.
-* **Záloha:** Pokud by se svislé uložení s FCP01 v praxi ukázalo moc natěsno, jako záložní krok zůstává návrat ke kombinaci *SWAT-T + Z-fold gáza*.
+* **Výcvik:** použití škrtidla a tlakového obvazu si nacvičit na kurzu první pomoci.
