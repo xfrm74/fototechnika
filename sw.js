@@ -9,7 +9,7 @@ self.addEventListener('fetch', e => {
   const r = e.request;
   if (r.method !== 'GET' || new URL(r.url).origin !== location.origin || r.headers.has('range')) return;
   e.respondWith(
-    fetch(r).then(res => {
+    fetch(r, { cache: 'no-cache' }).then(res => {
       if (res.ok) {
         const copy = res.clone();
         e.waitUntil(caches.open(CACHE).then(c => c.put(r, copy)));

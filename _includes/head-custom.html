@@ -5,3 +5,16 @@
 <script>
   if ('serviceWorker' in navigator) navigator.serviceWorker.register("{{ '/sw.js' | relative_url }}");
 </script>
+<script>
+  addEventListener('DOMContentLoaded', () => {
+    const b = document.createElement('button');
+    b.textContent = '⟳ Aktualizovat';
+    b.style.cssText = 'position:fixed;right:16px;bottom:16px;z-index:10;padding:10px 16px;border:0;border-radius:24px;background:#1f4d3a;color:#fff;font-size:15px;box-shadow:0 2px 8px rgba(0,0,0,.3)';
+    b.onclick = () => {
+      if (!navigator.onLine) { b.textContent = 'Bez připojení'; setTimeout(() => b.textContent = '⟳ Aktualizovat', 2000); return; }
+      location.reload();
+    };
+    document.body.appendChild(b);
+    document.body.style.paddingBottom = '72px';
+  });
+</script>
