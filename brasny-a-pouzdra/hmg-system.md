@@ -45,14 +45,15 @@ Původní varianta *SWAT-T + Z-fold gáza* byla nahrazena jediným **4" izraelsk
 
 | Položka | Rozměry / Parametry | Hmotnost | Uložení v kapse |
 | :--- | :--- | :--- | :--- |
-| **Mobilní telefon** | cca `15–16 × 7–8 × 1 cm` *(doplnit model)* | `~170–230 g` | Na plocho přes obvaz a čelovku, displejem od tvrdých předmětů |
+| **Samsung Galaxy S26 Ultra** | `17 × 8 × ~1 cm` | `~215 g` + obal | Na plocho přes obvaz a čelovku, displejem od tvrdých předmětů *(uložení ověřit, viz níže)* |
 | **4" izraelský obvaz** ([FirstCare FCP01](https://www.bexamed.cz/p/izraelsky-tlakovy-obvaz-firstcare-fcp01) / [Rhino Rescue 4"](https://www.alfarescue.cz/izraelske-obvazy-a-olaesy/rhino-rescue-izraelsky-tlakovy-obvaz-4-/)) | Vakuovaný (`~10,5 × 7,5 × 2,5 cm`), tlaková spona | `65–70 g` *(FCP01)* / `35–55 g` *(Rhino)* | Spodní a střední část kapsy |
 | **Nitecore NU20 Classic** (čelovka) | `5,2 × 3,3 × 2,4 cm`, zapnutý lock | `38 g` | Horní část kapsy |
 | **Náhradní baterie Sony NP-FZ100** *(volitelně)* | `5,2 × 3,9 × 2,3 cm` | `83 g` | Horní část vedle čelovky (v zip-sáčku / s krytkou kontaktů) |
 | **Mini nožík (35 mm)** | Přívěskový Victorinox | `~10–15 g` | Připnutý na poutko u zipu (mimo vakuový obal obvazu!) |
 | **DCF kapsa** (Hilltop M / MamTam) | `19 × 11 cm` / `19,5 × 13 cm` | `10–12 g` | Svisle podél boku v HMG Large |
 
-* **Celková váha modulu:** cca `300–360 g` (s telefonem a FCP01, bez náhradní baterie).
+* **Celková váha modulu:** cca `340–380 g` (s telefonem a FCP01, bez náhradní baterie).
+* **Ověřit – telefon a zúžení brašny:** hloubka brašny klesá z `10,9 cm` nahoře na `5,5 cm` u dna. Při rovnoměrném zúžení má `8 cm` až asi `11 cm` nad dnem, takže `17 cm` dlouhý telefon by nahoře přečníval přes `24,1 cm` vysokou brašnu asi o `4 cm`. Jde o výpočet bez započtení pružnosti stěn.
 
 ---
 
