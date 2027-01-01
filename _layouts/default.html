@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f3d2b">
+<title>{% if page.url == '/' %}Fototechnika{% else %}{{ page.title | default: 'Fototechnika' | escape }}{% endif %}</title>
+<link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
+<link rel="icon" href="{{ '/icons/icon-192.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/icons/icon-192.png' | relative_url }}">
+<style>
+/* Vzhled převzatý z aplikace Treky */
+:root { color-scheme: light dark; --bg:#fbfaf7; --fg:#1c1f1c; --line:#d8d5cc; --soft:#efede6; --link:#1b6b3f; }
+@media (prefers-color-scheme: dark) { :root { --bg:#131613; --fg:#e6e8e4; --line:#343a34; --soft:#1e231e; --link:#7fd3a0; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.5 system-ui, sans-serif; }
+header { position:sticky; top:0; z-index:10; display:flex; gap:8px; align-items:center; background:#1f3d2b; color:#fff;
+  padding:calc(8px + env(safe-area-inset-top)) 12px 8px; }
+header strong { flex:1; }
+header a, button { font:inherit; border:1px solid #fff8; background:transparent; color:#fff; border-radius:8px; padding:6px 12px; min-height:40px; min-width:44px; display:inline-flex; align-items:center; justify-content:center; text-decoration:none; cursor:pointer; }
+#status { font-size:13px; padding:6px 12px; background:var(--soft); }
+main { max-width:760px; margin:0 auto; padding:12px 14px calc(32px + env(safe-area-inset-bottom)); overflow-wrap:break-word; }
+a { color:var(--link); }
+h1 { font-size:1.5rem; line-height:1.25; } h2 { font-size:1.2rem; margin-top:1.6em; } h3 { font-size:1.05rem; }
+hr { border:0; border-top:1px solid var(--line); }
+blockquote { margin:1em 0; padding-left:12px; border-left:3px solid var(--line); }
+code { background:var(--soft); border-radius:4px; padding:0 4px; font-size:.9em; }
+.table { overflow-x:auto; }
+table { border-collapse:collapse; font-size:15px; min-width:100%; }
+th, td { border:1px solid var(--line); padding:5px 8px; text-align:left; vertical-align:top; min-width:3.5em; }
+th { background:var(--soft); }
+pre { overflow-x:auto; background:var(--soft); padding:10px; }
+main img { max-width:100%; height:auto; }
+main td img { max-width:none; }
+/* Rozcestník: nadpisy jako složky, odkazy jako řádky */
+.home h1 { display:none; }
+.home h2 { font-size:1rem; margin:0; padding:11px 2px; border-bottom:1px solid var(--line); }
+.home h2::before { content:"📂 "; }
+.home ul { list-style:none; margin:0 0 0 9px; padding:0 0 0 12px; border-left:1px solid var(--line); }
+.home li a { display:block; padding:11px 2px; border-bottom:1px solid var(--line); text-decoration:none; }
+</style>
+</head>
+<body>
+<header>
+  <a href="{{ '/' | relative_url }}" aria-label="Seznam">☰</a>
+  <strong>Fototechnika</strong>
+  <button id="share" aria-label="Sdílet odkaz na tuto stránku" title="Sdílet"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg></button>
+  <button id="update">Aktualizovat</button>
+</header>
+<div id="status" role="status">Verze {{ site.github.build_revision | slice: 0, 7 }} ze dne {{ site.time | date: "%-d. %-m. %Y" }}</div>
+<main{% if page.url == '/' %} class="home"{% endif %}>
+{{ content }}
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const status = $('status'), version = status.textContent;
+const say = msg => { status.textContent = msg; setTimeout(() => status.textContent = version, 3000); };
+for (const t of document.querySelectorAll('main table')) {
+  const box = document.createElement('div'); box.className = 'table'; t.replaceWith(box); box.append(t);
+}
+$('update').onclick = () => {
+  if (!navigator.onLine) return say('Nejsi online. Zůstává uložená verze.');
+  location.reload();
+};
+$('share').onclick = async () => {
+  const url = location.href;
+  const title = document.querySelector('main h1')?.textContent || document.title;
+  if (navigator.share) {
+    try { await navigator.share({ title, url }); return; }
+    catch (e) { if (e.name === 'AbortError') return; }
+  }
+  try { await navigator.clipboard.writeText(url); say('Odkaz zkopírován'); }
+  catch (e) { prompt('Odkaz na stránku:', url); }
+};
+if ('serviceWorker' in navigator) navigator.serviceWorker.register("{{ '/sw.js' | relative_url }}");
+</script>
+</body>
+</html>
