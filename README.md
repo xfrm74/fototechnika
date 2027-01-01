@@ -3,6 +3,7 @@
 ## Brašny a pouzdra
 
 - [HMG Camera Pod Large – modulární systém](brasny-a-pouzdra/hmg-system.md)
+- [Leichtmut Ranger – nepromokavé pouzdro na míru (175 mm)](brasny-a-pouzdra/leichtmut-ranger.md)
 
 ## Fotoaparáty
 
